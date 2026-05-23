@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (too large for GitHub)
+*.csv
+*.json
+*.pkl
+*.h5
+*.hdf5
+
+# Model files (too large)
+*.keras
+*.h5
+*.pb
+*.onnx
+
+# Output directories
+output/
+glove_embeddings/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Documentation (if you want to exclude)
+# *.md
+# *.txt
+
